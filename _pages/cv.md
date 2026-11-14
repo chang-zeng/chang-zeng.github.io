@@ -56,10 +56,19 @@ Research Experience
     * Modeled human and LLM decision-making processes by analyzing the behavior of the Weighted Generalized Means class in real-world scenarios involving multiple stakeholders.
     * Created flexible, robust distance metrics to quantify welfare disparities by comparing utility and disutility outcomes among diverse stakeholder groups.
     * Conducted minimax complexity analysis to evaluate the algorithm's efficiency for proper and improper epsilon-elicitation of fairness concepts.
+    * Published "AI Alignment Via Power Mean Elicitation" at AAMAS 2026 ([DOI](https://doi.org/10.65109/UAUY5393)) as primary contributor; authors are listed alphabetically.
   
 
 Work Experience
 ======
+* *Research Intern - Snowflake - Summer 2026*
+  * Mentor: Seung Won (Wilson) Yoo
+  * Contribution: 
+    * Contributed to CoCoEvolve (Cortex Code Evolve), an LLM-guided evolutionary optimizer whose agentic mutator uses meta-reflection: it retrieves evidence from the full evolutionary history and probes the live system before proposing mutations.
+    * Drove the DABStep data-agent optimization, reaching 92.8% held-out hard accuracy (vs. 78.4% for Meta-Harness and 30.4% for GEPA) and topping the public leaderboard.
+    * Ran the prompt-optimization experiments (11 percentage points above GEPA on HotpotQA) and the mathematical and systems benchmarks, where CoCoEvolve stayed competitive with specialized optimizers.
+    * Co-authored "Meta-Reflective Evolution Effectively Improves Production AI Systems" ([arXiv:2610.12794](https://arxiv.org/abs/2610.12794)), under review at ICLR 2027.
+
 * *Software Engineer Intern - X-Camp - 2023-Present*
   * Supervisor: Yuan Xu
   * Contribution: 
@@ -126,6 +135,13 @@ Skills
   * Unix/Linux, OSX/IOS, Windows
 
   
+Publications
+======
+  <ul>{% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+
 Talks
 ======
   <ul>{% for post in site.talks %}

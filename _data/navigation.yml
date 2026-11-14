@@ -4,7 +4,10 @@ main:
     url: /files/Chang_Zeng's_Resume.pdf    
 
   - title: "CV"
-    url: /cv/    
+    url: /cv/
+
+  - title: "Publications"
+    url: /publications/
 
   - title: "Talk"
     url: /talks/   
